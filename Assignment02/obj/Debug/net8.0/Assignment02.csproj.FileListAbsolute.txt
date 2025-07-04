@@ -1,0 +1,14 @@
+D:\Course\Back-End\Assignments\C#\Assignment02Solution\Assignment02\bin\Debug\net8.0\Assignment02.exe
+D:\Course\Back-End\Assignments\C#\Assignment02Solution\Assignment02\bin\Debug\net8.0\Assignment02.deps.json
+D:\Course\Back-End\Assignments\C#\Assignment02Solution\Assignment02\bin\Debug\net8.0\Assignment02.runtimeconfig.json
+D:\Course\Back-End\Assignments\C#\Assignment02Solution\Assignment02\bin\Debug\net8.0\Assignment02.dll
+D:\Course\Back-End\Assignments\C#\Assignment02Solution\Assignment02\bin\Debug\net8.0\Assignment02.pdb
+D:\Course\Back-End\Assignments\C#\Assignment02Solution\Assignment02\obj\Debug\net8.0\Assignment02.GeneratedMSBuildEditorConfig.editorconfig
+D:\Course\Back-End\Assignments\C#\Assignment02Solution\Assignment02\obj\Debug\net8.0\Assignment02.AssemblyInfoInputs.cache
+D:\Course\Back-End\Assignments\C#\Assignment02Solution\Assignment02\obj\Debug\net8.0\Assignment02.AssemblyInfo.cs
+D:\Course\Back-End\Assignments\C#\Assignment02Solution\Assignment02\obj\Debug\net8.0\Assignment02.csproj.CoreCompileInputs.cache
+D:\Course\Back-End\Assignments\C#\Assignment02Solution\Assignment02\obj\Debug\net8.0\Assignment02.dll
+D:\Course\Back-End\Assignments\C#\Assignment02Solution\Assignment02\obj\Debug\net8.0\refint\Assignment02.dll
+D:\Course\Back-End\Assignments\C#\Assignment02Solution\Assignment02\obj\Debug\net8.0\Assignment02.pdb
+D:\Course\Back-End\Assignments\C#\Assignment02Solution\Assignment02\obj\Debug\net8.0\Assignment02.genruntimeconfig.cache
+D:\Course\Back-End\Assignments\C#\Assignment02Solution\Assignment02\obj\Debug\net8.0\ref\Assignment02.dll
