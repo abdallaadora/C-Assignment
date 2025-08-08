@@ -1,0 +1,11 @@
+D:\Course\Back-End\Assignments\C#Advanced\Assignment02C#AdvancedSolution\FixedSizeList\bin\Debug\net8.0\FixedSizeList.deps.json
+D:\Course\Back-End\Assignments\C#Advanced\Assignment02C#AdvancedSolution\FixedSizeList\bin\Debug\net8.0\FixedSizeList.dll
+D:\Course\Back-End\Assignments\C#Advanced\Assignment02C#AdvancedSolution\FixedSizeList\bin\Debug\net8.0\FixedSizeList.pdb
+D:\Course\Back-End\Assignments\C#Advanced\Assignment02C#AdvancedSolution\FixedSizeList\obj\Debug\net8.0\FixedSizeList.GeneratedMSBuildEditorConfig.editorconfig
+D:\Course\Back-End\Assignments\C#Advanced\Assignment02C#AdvancedSolution\FixedSizeList\obj\Debug\net8.0\FixedSizeList.AssemblyInfoInputs.cache
+D:\Course\Back-End\Assignments\C#Advanced\Assignment02C#AdvancedSolution\FixedSizeList\obj\Debug\net8.0\FixedSizeList.AssemblyInfo.cs
+D:\Course\Back-End\Assignments\C#Advanced\Assignment02C#AdvancedSolution\FixedSizeList\obj\Debug\net8.0\FixedSizeList.csproj.CoreCompileInputs.cache
+D:\Course\Back-End\Assignments\C#Advanced\Assignment02C#AdvancedSolution\FixedSizeList\obj\Debug\net8.0\FixedSizeList.dll
+D:\Course\Back-End\Assignments\C#Advanced\Assignment02C#AdvancedSolution\FixedSizeList\obj\Debug\net8.0\refint\FixedSizeList.dll
+D:\Course\Back-End\Assignments\C#Advanced\Assignment02C#AdvancedSolution\FixedSizeList\obj\Debug\net8.0\FixedSizeList.pdb
+D:\Course\Back-End\Assignments\C#Advanced\Assignment02C#AdvancedSolution\FixedSizeList\obj\Debug\net8.0\ref\FixedSizeList.dll
