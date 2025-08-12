@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Course\\Back-End\\Assignments\\C#Advanced\\Assignment03C#AdvancedSolution\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EB9A4918-AA76-4B60-BB40-6B990DDDAF69}|Assignment03C#Advanced\\Assignment03C#Advanced.csproj|d:\\course\\back-end\\assignments\\c#advanced\\assignment03c#advancedsolution\\assignment03c#advanced\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB9A4918-AA76-4B60-BB40-6B990DDDAF69}|Assignment03C#Advanced\\Assignment03C#Advanced.csproj|solutionrelative:assignment03c#advanced\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Course\\Back-End\\Assignments\\C#Advanced\\Assignment03C#AdvancedSolution\\Assignment03C#Advanced\\Program.cs",
+              "RelativeDocumentMoniker": "Assignment03C#Advanced\\Program.cs",
+              "ToolTip": "D:\\Course\\Back-End\\Assignments\\C#Advanced\\Assignment03C#AdvancedSolution\\Assignment03C#Advanced\\Program.cs",
+              "RelativeToolTip": "Assignment03C#Advanced\\Program.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAAAEcAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T21:42:40.705Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

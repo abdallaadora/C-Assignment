@@ -1,0 +1,14 @@
+D:\Course\Back-End\Assignments\C#Advanced\Assignment03C#AdvancedSolution\Assignment03C#Advanced\bin\Debug\net8.0\Assignment03C#Advanced.exe
+D:\Course\Back-End\Assignments\C#Advanced\Assignment03C#AdvancedSolution\Assignment03C#Advanced\bin\Debug\net8.0\Assignment03C#Advanced.deps.json
+D:\Course\Back-End\Assignments\C#Advanced\Assignment03C#AdvancedSolution\Assignment03C#Advanced\bin\Debug\net8.0\Assignment03C#Advanced.runtimeconfig.json
+D:\Course\Back-End\Assignments\C#Advanced\Assignment03C#AdvancedSolution\Assignment03C#Advanced\bin\Debug\net8.0\Assignment03C#Advanced.dll
+D:\Course\Back-End\Assignments\C#Advanced\Assignment03C#AdvancedSolution\Assignment03C#Advanced\bin\Debug\net8.0\Assignment03C#Advanced.pdb
+D:\Course\Back-End\Assignments\C#Advanced\Assignment03C#AdvancedSolution\Assignment03C#Advanced\obj\Debug\net8.0\Assignment03C#Advanced.GeneratedMSBuildEditorConfig.editorconfig
+D:\Course\Back-End\Assignments\C#Advanced\Assignment03C#AdvancedSolution\Assignment03C#Advanced\obj\Debug\net8.0\Assignment03C#Advanced.AssemblyInfoInputs.cache
+D:\Course\Back-End\Assignments\C#Advanced\Assignment03C#AdvancedSolution\Assignment03C#Advanced\obj\Debug\net8.0\Assignment03C#Advanced.AssemblyInfo.cs
+D:\Course\Back-End\Assignments\C#Advanced\Assignment03C#AdvancedSolution\Assignment03C#Advanced\obj\Debug\net8.0\Assignment03C#Advanced.csproj.CoreCompileInputs.cache
+D:\Course\Back-End\Assignments\C#Advanced\Assignment03C#AdvancedSolution\Assignment03C#Advanced\obj\Debug\net8.0\Assignment03C#Advanced.dll
+D:\Course\Back-End\Assignments\C#Advanced\Assignment03C#AdvancedSolution\Assignment03C#Advanced\obj\Debug\net8.0\refint\Assignment03C#Advanced.dll
+D:\Course\Back-End\Assignments\C#Advanced\Assignment03C#AdvancedSolution\Assignment03C#Advanced\obj\Debug\net8.0\Assignment03C#Advanced.pdb
+D:\Course\Back-End\Assignments\C#Advanced\Assignment03C#AdvancedSolution\Assignment03C#Advanced\obj\Debug\net8.0\Assignment03C#Advanced.genruntimeconfig.cache
+D:\Course\Back-End\Assignments\C#Advanced\Assignment03C#AdvancedSolution\Assignment03C#Advanced\obj\Debug\net8.0\ref\Assignment03C#Advanced.dll
