@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Course\\Back-End\\Assignments\\LINQ\\Assignment01LINQSolution\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{219DA071-9551-40D2-9CF2-748E9AC59652}|Assignment01LINQ\\Assignment01LINQ.csproj|d:\\course\\back-end\\assignments\\linq\\assignment01linqsolution\\assignment01linq\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{219DA071-9551-40D2-9CF2-748E9AC59652}|Assignment01LINQ\\Assignment01LINQ.csproj|solutionrelative:assignment01linq\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{219DA071-9551-40D2-9CF2-748E9AC59652}|Assignment01LINQ\\Assignment01LINQ.csproj|d:\\course\\back-end\\assignments\\linq\\assignment01linqsolution\\assignment01linq\\listgenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{219DA071-9551-40D2-9CF2-748E9AC59652}|Assignment01LINQ\\Assignment01LINQ.csproj|solutionrelative:assignment01linq\\listgenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{219DA071-9551-40D2-9CF2-748E9AC59652}|Assignment01LINQ\\Assignment01LINQ.csproj|d:\\course\\back-end\\assignments\\linq\\assignment01linqsolution\\assignment01linq\\stringcomper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{219DA071-9551-40D2-9CF2-748E9AC59652}|Assignment01LINQ\\Assignment01LINQ.csproj|solutionrelative:assignment01linq\\stringcomper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "StringComper.cs",
+              "DocumentMoniker": "D:\\Course\\Back-End\\Assignments\\LINQ\\Assignment01LINQSolution\\Assignment01LINQ\\StringComper.cs",
+              "RelativeDocumentMoniker": "Assignment01LINQ\\StringComper.cs",
+              "ToolTip": "D:\\Course\\Back-End\\Assignments\\LINQ\\Assignment01LINQSolution\\Assignment01LINQ\\StringComper.cs",
+              "RelativeToolTip": "Assignment01LINQ\\StringComper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T22:42:51.962Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ListGenerator.cs",
+              "DocumentMoniker": "D:\\Course\\Back-End\\Assignments\\LINQ\\Assignment01LINQSolution\\Assignment01LINQ\\ListGenerator.cs",
+              "RelativeDocumentMoniker": "Assignment01LINQ\\ListGenerator.cs",
+              "ToolTip": "D:\\Course\\Back-End\\Assignments\\LINQ\\Assignment01LINQSolution\\Assignment01LINQ\\ListGenerator.cs",
+              "RelativeToolTip": "Assignment01LINQ\\ListGenerator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T21:41:57.078Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Course\\Back-End\\Assignments\\LINQ\\Assignment01LINQSolution\\Assignment01LINQ\\Program.cs",
+              "RelativeDocumentMoniker": "Assignment01LINQ\\Program.cs",
+              "ToolTip": "D:\\Course\\Back-End\\Assignments\\LINQ\\Assignment01LINQSolution\\Assignment01LINQ\\Program.cs",
+              "RelativeToolTip": "Assignment01LINQ\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIIAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T21:40:51.301Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
