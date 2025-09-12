@@ -1,0 +1,14 @@
+D:\Course\Back-End\Assignments\LINQ\Assignment02\Assignment02LINQSolution\Assignment02LINQ\bin\Debug\net9.0\Assignment02LINQ.exe
+D:\Course\Back-End\Assignments\LINQ\Assignment02\Assignment02LINQSolution\Assignment02LINQ\bin\Debug\net9.0\Assignment02LINQ.deps.json
+D:\Course\Back-End\Assignments\LINQ\Assignment02\Assignment02LINQSolution\Assignment02LINQ\bin\Debug\net9.0\Assignment02LINQ.runtimeconfig.json
+D:\Course\Back-End\Assignments\LINQ\Assignment02\Assignment02LINQSolution\Assignment02LINQ\bin\Debug\net9.0\Assignment02LINQ.dll
+D:\Course\Back-End\Assignments\LINQ\Assignment02\Assignment02LINQSolution\Assignment02LINQ\bin\Debug\net9.0\Assignment02LINQ.pdb
+D:\Course\Back-End\Assignments\LINQ\Assignment02\Assignment02LINQSolution\Assignment02LINQ\obj\Debug\net9.0\Assignment02LINQ.GeneratedMSBuildEditorConfig.editorconfig
+D:\Course\Back-End\Assignments\LINQ\Assignment02\Assignment02LINQSolution\Assignment02LINQ\obj\Debug\net9.0\Assignment02LINQ.AssemblyInfoInputs.cache
+D:\Course\Back-End\Assignments\LINQ\Assignment02\Assignment02LINQSolution\Assignment02LINQ\obj\Debug\net9.0\Assignment02LINQ.AssemblyInfo.cs
+D:\Course\Back-End\Assignments\LINQ\Assignment02\Assignment02LINQSolution\Assignment02LINQ\obj\Debug\net9.0\Assignment02LINQ.csproj.CoreCompileInputs.cache
+D:\Course\Back-End\Assignments\LINQ\Assignment02\Assignment02LINQSolution\Assignment02LINQ\obj\Debug\net9.0\Assignment02LINQ.dll
+D:\Course\Back-End\Assignments\LINQ\Assignment02\Assignment02LINQSolution\Assignment02LINQ\obj\Debug\net9.0\refint\Assignment02LINQ.dll
+D:\Course\Back-End\Assignments\LINQ\Assignment02\Assignment02LINQSolution\Assignment02LINQ\obj\Debug\net9.0\Assignment02LINQ.pdb
+D:\Course\Back-End\Assignments\LINQ\Assignment02\Assignment02LINQSolution\Assignment02LINQ\obj\Debug\net9.0\Assignment02LINQ.genruntimeconfig.cache
+D:\Course\Back-End\Assignments\LINQ\Assignment02\Assignment02LINQSolution\Assignment02LINQ\obj\Debug\net9.0\ref\Assignment02LINQ.dll

@@ -1,0 +1,122 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Course\\Back-End\\Assignments\\LINQ\\Assignment02\\Assignment02LINQSolution\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DA385175-EF5D-4342-A0EE-D1D3F7B50C2F}|Assignment02LINQ\\Assignment02LINQ.csproj|d:\\course\\back-end\\assignments\\linq\\assignment02\\assignment02linqsolution\\assignment02linq\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA385175-EF5D-4342-A0EE-D1D3F7B50C2F}|Assignment02LINQ\\Assignment02LINQ.csproj|solutionrelative:assignment02linq\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA385175-EF5D-4342-A0EE-D1D3F7B50C2F}|Assignment02LINQ\\Assignment02LINQ.csproj|d:\\course\\back-end\\assignments\\linq\\assignment02\\assignment02linqsolution\\assignment02linq\\data\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA385175-EF5D-4342-A0EE-D1D3F7B50C2F}|Assignment02LINQ\\Assignment02LINQ.csproj|solutionrelative:assignment02linq\\data\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA385175-EF5D-4342-A0EE-D1D3F7B50C2F}|Assignment02LINQ\\Assignment02LINQ.csproj|d:\\course\\back-end\\assignments\\linq\\assignment02\\assignment02linqsolution\\assignment02linq\\assignment02linq.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{DA385175-EF5D-4342-A0EE-D1D3F7B50C2F}|Assignment02LINQ\\Assignment02LINQ.csproj|solutionrelative:assignment02linq\\assignment02linq.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA385175-EF5D-4342-A0EE-D1D3F7B50C2F}|Assignment02LINQ\\Assignment02LINQ.csproj|d:\\course\\back-end\\assignments\\linq\\assignment02\\assignment02linqsolution\\assignment02linq\\data\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA385175-EF5D-4342-A0EE-D1D3F7B50C2F}|Assignment02LINQ\\Assignment02LINQ.csproj|solutionrelative:assignment02linq\\data\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA385175-EF5D-4342-A0EE-D1D3F7B50C2F}|Assignment02LINQ\\Assignment02LINQ.csproj|d:\\course\\back-end\\assignments\\linq\\assignment02\\assignment02linqsolution\\assignment02linq\\data\\listgenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA385175-EF5D-4342-A0EE-D1D3F7B50C2F}|Assignment02LINQ\\Assignment02LINQ.csproj|solutionrelative:assignment02linq\\data\\listgenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA385175-EF5D-4342-A0EE-D1D3F7B50C2F}|Assignment02LINQ\\Assignment02LINQ.csproj|d:\\course\\back-end\\assignments\\linq\\assignment02\\assignment02linqsolution\\assignment02linq\\data\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA385175-EF5D-4342-A0EE-D1D3F7B50C2F}|Assignment02LINQ\\Assignment02LINQ.csproj|solutionrelative:assignment02linq\\data\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Assignment02LINQ",
+              "DocumentMoniker": "D:\\Course\\Back-End\\Assignments\\LINQ\\Assignment02\\Assignment02LINQSolution\\Assignment02LINQ\\Assignment02LINQ.csproj",
+              "RelativeDocumentMoniker": "Assignment02LINQ\\Assignment02LINQ.csproj",
+              "ToolTip": "D:\\Course\\Back-End\\Assignments\\LINQ\\Assignment02\\Assignment02LINQSolution\\Assignment02LINQ\\Assignment02LINQ.csproj",
+              "RelativeToolTip": "Assignment02LINQ\\Assignment02LINQ.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-11T17:18:17.327Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Product.cs",
+              "DocumentMoniker": "D:\\Course\\Back-End\\Assignments\\LINQ\\Assignment02\\Assignment02LINQSolution\\Assignment02LINQ\\Data\\Product.cs",
+              "RelativeDocumentMoniker": "Assignment02LINQ\\Data\\Product.cs",
+              "ToolTip": "D:\\Course\\Back-End\\Assignments\\LINQ\\Assignment02\\Assignment02LINQSolution\\Assignment02LINQ\\Data\\Product.cs",
+              "RelativeToolTip": "Assignment02LINQ\\Data\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T17:18:01.981Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Order.cs",
+              "DocumentMoniker": "D:\\Course\\Back-End\\Assignments\\LINQ\\Assignment02\\Assignment02LINQSolution\\Assignment02LINQ\\Data\\Order.cs",
+              "RelativeDocumentMoniker": "Assignment02LINQ\\Data\\Order.cs",
+              "ToolTip": "D:\\Course\\Back-End\\Assignments\\LINQ\\Assignment02\\Assignment02LINQSolution\\Assignment02LINQ\\Data\\Order.cs",
+              "RelativeToolTip": "Assignment02LINQ\\Data\\Order.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T17:17:56.604Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "D:\\Course\\Back-End\\Assignments\\LINQ\\Assignment02\\Assignment02LINQSolution\\Assignment02LINQ\\Data\\Customer.cs",
+              "RelativeDocumentMoniker": "Assignment02LINQ\\Data\\Customer.cs",
+              "ToolTip": "D:\\Course\\Back-End\\Assignments\\LINQ\\Assignment02\\Assignment02LINQSolution\\Assignment02LINQ\\Data\\Customer.cs",
+              "RelativeToolTip": "Assignment02LINQ\\Data\\Customer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T17:17:47.141Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ListGenerator.cs",
+              "DocumentMoniker": "D:\\Course\\Back-End\\Assignments\\LINQ\\Assignment02\\Assignment02LINQSolution\\Assignment02LINQ\\Data\\ListGenerator.cs",
+              "RelativeDocumentMoniker": "Assignment02LINQ\\Data\\ListGenerator.cs",
+              "ToolTip": "D:\\Course\\Back-End\\Assignments\\LINQ\\Assignment02\\Assignment02LINQSolution\\Assignment02LINQ\\Data\\ListGenerator.cs",
+              "RelativeToolTip": "Assignment02LINQ\\Data\\ListGenerator.cs",
+              "ViewState": "AgIAAKIAAAAAAAAAAAAAAAoAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T17:16:54.02Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Course\\Back-End\\Assignments\\LINQ\\Assignment02\\Assignment02LINQSolution\\Assignment02LINQ\\Program.cs",
+              "RelativeDocumentMoniker": "Assignment02LINQ\\Program.cs",
+              "ToolTip": "D:\\Course\\Back-End\\Assignments\\LINQ\\Assignment02\\Assignment02LINQSolution\\Assignment02LINQ\\Program.cs*",
+              "RelativeToolTip": "Assignment02LINQ\\Program.cs*",
+              "ViewState": "AgIAADYBAAAAAAAAAAAAAEYBAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-11T17:01:41.139Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
