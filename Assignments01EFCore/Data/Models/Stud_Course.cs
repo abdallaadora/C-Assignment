@@ -12,10 +12,13 @@ namespace Assignments01EFCore.Data.Models
         [Key]
         public int Stud_Id { get; set; }
 
-        public decimal Course_Id { get; set; }
+        public int Course_Id { get; set; }
 
-        public string Grade { get; set; }
+        public string Grade { get; set; } = null!;
 
-       
+        public Course Course { get; set; } = null!;
+
+        public Student Student { get; set; } = null!;
+
     }
 }

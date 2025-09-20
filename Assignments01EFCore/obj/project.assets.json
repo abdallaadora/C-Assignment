@@ -4716,11 +4716,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "D:\\Course\\Back-End\\Assignments\\EFC\\Assignments01EFCoreSolution\\Assignments01EFCore\\Assignments01EFCore.csproj",
+      "projectUniqueName": "D:\\Course\\Back-End\\Assignments\\EFC\\Assignments02EFCoreSolution\\Assignments01EFCore\\Assignments01EFCore.csproj",
       "projectName": "Assignments01EFCore",
-      "projectPath": "D:\\Course\\Back-End\\Assignments\\EFC\\Assignments01EFCoreSolution\\Assignments01EFCore\\Assignments01EFCore.csproj",
+      "projectPath": "D:\\Course\\Back-End\\Assignments\\EFC\\Assignments02EFCoreSolution\\Assignments01EFCore\\Assignments01EFCore.csproj",
       "packagesPath": "C:\\Users\\Abdal\\.nuget\\packages\\",
-      "outputPath": "D:\\Course\\Back-End\\Assignments\\EFC\\Assignments01EFCoreSolution\\Assignments01EFCore\\obj\\",
+      "outputPath": "D:\\Course\\Back-End\\Assignments\\EFC\\Assignments02EFCoreSolution\\Assignments01EFCore\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

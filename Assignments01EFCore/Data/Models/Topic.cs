@@ -9,6 +9,8 @@ namespace Assignments01EFCore.Data.Models
         public int Id { get; set; }
 
         [Column("TopicName" ,TypeName ="varchar(50)")]
-        public string Name { get; set; }
+        public string Name { get; set; } = null!;
+
+        public ICollection<Course> Courses { get; set; } = null!;
     }
 }

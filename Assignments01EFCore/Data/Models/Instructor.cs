@@ -10,7 +10,7 @@ namespace Assignments01EFCore.Data.Models
     {
         public int Id { get; set; }
 
-        public string Name { get; set; }
+        public string Name { get; set; } = null!;
 
         public decimal Bouns { get; set; }
 
@@ -21,5 +21,9 @@ namespace Assignments01EFCore.Data.Models
         public decimal  HourRate { get; set; }
 
         public int Dept_Id { get; set; }
+
+        public Department Department { get; set; } = null!;
+
+        public ICollection<Course_Inst> Course_Insts { get; set; } = null!;
     }
 }

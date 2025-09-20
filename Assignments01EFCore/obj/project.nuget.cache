@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "1mq69ICXCtU=",
+  "dgSpecHash": "IwGGM66aiS4=",
   "success": true,
-  "projectFilePath": "D:\\Course\\Back-End\\Assignments\\EFC\\Assignments01EFCoreSolution\\Assignments01EFCore\\Assignments01EFCore.csproj",
+  "projectFilePath": "D:\\Course\\Back-End\\Assignments\\EFC\\Assignments02EFCoreSolution\\Assignments01EFCore\\Assignments01EFCore.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\Abdal\\.nuget\\packages\\azure.core\\1.38.0\\azure.core.1.38.0.nupkg.sha512",
     "C:\\Users\\Abdal\\.nuget\\packages\\azure.identity\\1.11.4\\azure.identity.1.11.4.nupkg.sha512",

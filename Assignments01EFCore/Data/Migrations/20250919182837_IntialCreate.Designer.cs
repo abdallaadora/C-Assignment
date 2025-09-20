@@ -12,7 +12,7 @@ using Microsoft.EntityFrameworkCore.Storage.ValueConversion;
 namespace Assignments01EFCore.Data.Migrations
 {
     [DbContext(typeof(MyITIDbContext))]
-    [Migration("20250913161936_IntialCreate")]
+    [Migration("20250919182837_IntialCreate")]
     partial class IntialCreate
     {
         /// <inheritdoc />
@@ -49,16 +49,15 @@ namespace Assignments01EFCore.Data.Migrations
 
                     b.HasKey("Id");
 
-                    b.ToTable("Courses");
+                    b.HasIndex("Top_ID");
+
+                    b.ToTable("Course");
                 });
 
             modelBuilder.Entity("Assignments01EFCore.Data.Models.Course_Inst", b =>
                 {
                     b.Property<int>("inst_ID")
-                        .ValueGeneratedOnAdd()
                         .HasColumnType("int");
-
-                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("inst_ID"));
 
                     b.Property<int>("Course_ID")
                         .HasColumnType("int");
@@ -67,9 +66,11 @@ namespace Assignments01EFCore.Data.Migrations
                         .IsRequired()
                         .HasColumnType("nvarchar(max)");
 
-                    b.HasKey("inst_ID");
+                    b.HasKey("inst_ID", "Course_ID");
 
-                    b.ToTable("Course_Insts");
+                    b.HasIndex("Course_ID");
+
+                    b.ToTable("Course_Inst");
                 });
 
             modelBuilder.Entity("Assignments01EFCore.Data.Models.Department", b =>
@@ -92,7 +93,9 @@ namespace Assignments01EFCore.Data.Migrations
 
                     b.HasKey("ID");
 
-                    b.ToTable("Departments");
+                    b.HasIndex("Ins_ID");
+
+                    b.ToTable("Department");
                 });
 
             modelBuilder.Entity("Assignments01EFCore.Data.Models.Instructor", b =>
@@ -124,19 +127,18 @@ namespace Assignments01EFCore.Data.Migrations
 
                     b.HasKey("Id");
 
-                    b.ToTable("Instructors");
+                    b.HasIndex("Dept_Id");
+
+                    b.ToTable("Instructor");
                 });
 
             modelBuilder.Entity("Assignments01EFCore.Data.Models.Stud_Course", b =>
                 {
                     b.Property<int>("Stud_Id")
-                        .ValueGeneratedOnAdd()
                         .HasColumnType("int");
 
-                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Stud_Id"));
-
-                    b.Property<decimal>("Course_Id")
-                        .HasColumnType("decimal(18,2)");
+                    b.Property<int>("Course_Id")
+                        .HasColumnType("int");
 
                     b.Property<string>("Grade")
                         .IsRequired()
@@ -144,7 +146,9 @@ namespace Assignments01EFCore.Data.Migrations
 
                     b.HasKey("Stud_Id");
 
-                    b.ToTable("Stud_Courses");
+                    b.HasIndex("Course_Id");
+
+                    b.ToTable("Stud_Course");
                 });
 
             modelBuilder.Entity("Assignments01EFCore.Data.Models.Student", b =>
@@ -174,7 +178,9 @@ namespace Assignments01EFCore.Data.Migrations
 
                     b.HasKey("Id");
 
-                    b.ToTable("Students");
+                    b.HasIndex("Dep_Id");
+
+                    b.ToTable("Student");
                 });
 
             modelBuilder.Entity("Assignments01EFCore.Data.Models.Topic", b =>
@@ -193,6 +199,115 @@ namespace Assignments01EFCore.Data.Migrations
                     b.HasKey("Id");
 
                     b.ToTable("Topics");
+                });
+
+            modelBuilder.Entity("Assignments01EFCore.Data.Models.Course", b =>
+                {
+                    b.HasOne("Assignments01EFCore.Data.Models.Topic", "Topic")
+                        .WithMany("Courses")
+                        .HasForeignKey("Top_ID")
+                        .OnDelete(DeleteBehavior.Restrict)
+                        .IsRequired();
+
+                    b.Navigation("Topic");
+                });
+
+            modelBuilder.Entity("Assignments01EFCore.Data.Models.Course_Inst", b =>
+                {
+                    b.HasOne("Assignments01EFCore.Data.Models.Course", "Course")
+                        .WithMany("Course_Insts")
+                        .HasForeignKey("Course_ID")
+                        .OnDelete(DeleteBehavior.Restrict)
+                        .IsRequired();
+
+                    b.HasOne("Assignments01EFCore.Data.Models.Instructor", "Instructor")
+                        .WithMany("Course_Insts")
+                        .HasForeignKey("inst_ID")
+                        .OnDelete(DeleteBehavior.Restrict)
+                        .IsRequired();
+
+                    b.Navigation("Course");
+
+                    b.Navigation("Instructor");
+                });
+
+            modelBuilder.Entity("Assignments01EFCore.Data.Models.Department", b =>
+                {
+                    b.HasOne("Assignments01EFCore.Data.Models.Instructor", "Instructor")
+                        .WithMany()
+                        .HasForeignKey("Ins_ID")
+                        .OnDelete(DeleteBehavior.Restrict)
+                        .IsRequired();
+
+                    b.Navigation("Instructor");
+                });
+
+            modelBuilder.Entity("Assignments01EFCore.Data.Models.Instructor", b =>
+                {
+                    b.HasOne("Assignments01EFCore.Data.Models.Department", "Department")
+                        .WithMany()
+                        .HasForeignKey("Dept_Id")
+                        .OnDelete(DeleteBehavior.Restrict)
+                        .IsRequired();
+
+                    b.Navigation("Department");
+                });
+
+            modelBuilder.Entity("Assignments01EFCore.Data.Models.Stud_Course", b =>
+                {
+                    b.HasOne("Assignments01EFCore.Data.Models.Course", "Course")
+                        .WithMany("Stud_Courses")
+                        .HasForeignKey("Course_Id")
+                        .OnDelete(DeleteBehavior.Restrict)
+                        .IsRequired();
+
+                    b.HasOne("Assignments01EFCore.Data.Models.Student", "Student")
+                        .WithMany("Stud_Courses")
+                        .HasForeignKey("Stud_Id")
+                        .OnDelete(DeleteBehavior.Restrict)
+                        .IsRequired();
+
+                    b.Navigation("Course");
+
+                    b.Navigation("Student");
+                });
+
+            modelBuilder.Entity("Assignments01EFCore.Data.Models.Student", b =>
+                {
+                    b.HasOne("Assignments01EFCore.Data.Models.Department", "Department")
+                        .WithMany("Students")
+                        .HasForeignKey("Dep_Id")
+                        .OnDelete(DeleteBehavior.Restrict)
+                        .IsRequired();
+
+                    b.Navigation("Department");
+                });
+
+            modelBuilder.Entity("Assignments01EFCore.Data.Models.Course", b =>
+                {
+                    b.Navigation("Course_Insts");
+
+                    b.Navigation("Stud_Courses");
+                });
+
+            modelBuilder.Entity("Assignments01EFCore.Data.Models.Department", b =>
+                {
+                    b.Navigation("Students");
+                });
+
+            modelBuilder.Entity("Assignments01EFCore.Data.Models.Instructor", b =>
+                {
+                    b.Navigation("Course_Insts");
+                });
+
+            modelBuilder.Entity("Assignments01EFCore.Data.Models.Student", b =>
+                {
+                    b.Navigation("Stud_Courses");
+                });
+
+            modelBuilder.Entity("Assignments01EFCore.Data.Models.Topic", b =>
+                {
+                    b.Navigation("Courses");
                 });
 #pragma warning restore 612, 618
         }

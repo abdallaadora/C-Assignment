@@ -9,8 +9,11 @@ namespace Assignments01EFCore.Data.Models
     internal class Department
     {
         public int ID { get; set; }
-        public string Name { get; set; }
+        public string Name { get; set; } = null!;
         public int Ins_ID { get; set; }
         public DateTime HiringDate { get; set; }
+
+        public Instructor Instructor { get; set; } = null!;
+        public ICollection<Student> Students { get; set; } = null!;
     }
 }
