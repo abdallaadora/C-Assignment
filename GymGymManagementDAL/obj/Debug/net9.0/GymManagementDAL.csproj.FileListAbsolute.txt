@@ -1,0 +1,12 @@
+D:\Course\Back-End\Assignments\EFC\GymManagementSystemSolution\GymGymManagementDAL\bin\Debug\net9.0\GymManagementDAL.deps.json
+D:\Course\Back-End\Assignments\EFC\GymManagementSystemSolution\GymGymManagementDAL\bin\Debug\net9.0\GymManagementDAL.dll
+D:\Course\Back-End\Assignments\EFC\GymManagementSystemSolution\GymGymManagementDAL\bin\Debug\net9.0\GymManagementDAL.pdb
+D:\Course\Back-End\Assignments\EFC\GymManagementSystemSolution\GymGymManagementDAL\obj\Debug\net9.0\GymManagementDAL.csproj.AssemblyReference.cache
+D:\Course\Back-End\Assignments\EFC\GymManagementSystemSolution\GymGymManagementDAL\obj\Debug\net9.0\GymManagementDAL.GeneratedMSBuildEditorConfig.editorconfig
+D:\Course\Back-End\Assignments\EFC\GymManagementSystemSolution\GymGymManagementDAL\obj\Debug\net9.0\GymManagementDAL.AssemblyInfoInputs.cache
+D:\Course\Back-End\Assignments\EFC\GymManagementSystemSolution\GymGymManagementDAL\obj\Debug\net9.0\GymManagementDAL.AssemblyInfo.cs
+D:\Course\Back-End\Assignments\EFC\GymManagementSystemSolution\GymGymManagementDAL\obj\Debug\net9.0\GymManagementDAL.csproj.CoreCompileInputs.cache
+D:\Course\Back-End\Assignments\EFC\GymManagementSystemSolution\GymGymManagementDAL\obj\Debug\net9.0\GymManagementDAL.dll
+D:\Course\Back-End\Assignments\EFC\GymManagementSystemSolution\GymGymManagementDAL\obj\Debug\net9.0\refint\GymManagementDAL.dll
+D:\Course\Back-End\Assignments\EFC\GymManagementSystemSolution\GymGymManagementDAL\obj\Debug\net9.0\GymManagementDAL.pdb
+D:\Course\Back-End\Assignments\EFC\GymManagementSystemSolution\GymGymManagementDAL\obj\Debug\net9.0\ref\GymManagementDAL.dll

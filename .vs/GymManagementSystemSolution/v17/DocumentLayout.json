@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Course\\Back-End\\Assignments\\EFC\\GymManagementSystemSolution\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{84FD9844-ED08-456F-9918-4D37D8FB5447}|GymManagementPL\\GymManagementPL.csproj|d:\\course\\back-end\\assignments\\efc\\gymmanagementsystemsolution\\gymmanagementpl\\views\\session\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{84FD9844-ED08-456F-9918-4D37D8FB5447}|GymManagementPL\\GymManagementPL.csproj|solutionrelative:gymmanagementpl\\views\\session\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84FD9844-ED08-456F-9918-4D37D8FB5447}|GymManagementPL\\GymManagementPL.csproj|d:\\course\\back-end\\assignments\\efc\\gymmanagementsystemsolution\\gymmanagementpl\\controllers\\sessioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{84FD9844-ED08-456F-9918-4D37D8FB5447}|GymManagementPL\\GymManagementPL.csproj|solutionrelative:gymmanagementpl\\controllers\\sessioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "D:\\Course\\Back-End\\Assignments\\EFC\\GymManagementSystemSolution\\GymManagementPL\\Views\\Session\\Delete.cshtml",
+              "RelativeDocumentMoniker": "GymManagementPL\\Views\\Session\\Delete.cshtml",
+              "ToolTip": "D:\\Course\\Back-End\\Assignments\\EFC\\GymManagementSystemSolution\\GymManagementPL\\Views\\Session\\Delete.cshtml",
+              "RelativeToolTip": "GymManagementPL\\Views\\Session\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-27T16:46:35.586Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SessionController.cs",
+              "DocumentMoniker": "D:\\Course\\Back-End\\Assignments\\EFC\\GymManagementSystemSolution\\GymManagementPL\\Controllers\\SessionController.cs",
+              "RelativeDocumentMoniker": "GymManagementPL\\Controllers\\SessionController.cs",
+              "ToolTip": "D:\\Course\\Back-End\\Assignments\\EFC\\GymManagementSystemSolution\\GymManagementPL\\Controllers\\SessionController.cs",
+              "RelativeToolTip": "GymManagementPL\\Controllers\\SessionController.cs",
+              "ViewState": "AgIAAGcAAAAAAAAAAAAkwKYAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T15:59:21.238Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

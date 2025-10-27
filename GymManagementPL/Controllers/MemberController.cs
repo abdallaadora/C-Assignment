@@ -1,0 +1,194 @@
+﻿using GymManagementBLL.Services.Interfaces;
+using GymManagementBLL.ViewModels.MemberViewModel;
+using Microsoft.AspNetCore.Mvc;
+
+namespace GymManagementPL.Controllers
+{
+    public class MemberController : Controller
+    {
+        private readonly IMemberService _memberService;
+
+        public MemberController(IMemberService memberService)
+        {
+            _memberService = memberService;
+        }
+        #region Get All Members
+        public ActionResult Index()
+        {
+            var Members = _memberService.GetAllMembers();
+            return View(Members);
+        }
+        #endregion
+
+        #region Get Member Details
+
+        public ActionResult MemberDetails(int id)
+        {
+            if (id <= 0)
+            {
+                TempData["ErrorMessage"] = "Id Of Member Can Not Be 0 Or Naigative Number";
+                return RedirectToAction(nameof(Index));
+
+            }
+            var Member = _memberService.GetMemberDetails(id);
+            if (Member is null)
+            {
+                TempData["ErrorMessage"] = "Member Not Found";
+                return RedirectToAction(nameof(Index));
+
+            }
+
+
+            return View(Member);
+        }
+
+        #endregion
+
+        #region Get MemberHealthRecoredDetails
+
+        public ActionResult HealthRecordDetails(int id)
+        {
+            if (id <= 0)
+            {
+
+                TempData["ErrorMessage"] = "Id Of Health Record Can Not Be 0 Or Naigative Number";
+            return RedirectToAction(nameof(Index));
+
+            }
+
+            var HealthRecord  = _memberService.GetMemberHealthRecordDetails(id);
+            if (HealthRecord is null)
+            {
+                TempData["ErrorMessage"] = "Health Record Not Found";
+
+                return RedirectToAction(nameof(Index));
+
+            }
+
+            return View(HealthRecord);
+        }
+
+
+        #endregion
+
+        #region Add Member 
+
+        public ActionResult Create()
+        {
+            return View();
+        }
+        [HttpPost]
+        public ActionResult CreateMember(CreateMemberViewModel createMember)
+        {
+            if (!ModelState.IsValid)
+            {
+                ModelState.AddModelError("DataInvalid", "Check Data And Missing Fields");
+                return View(nameof(Create) , createMember);
+            }
+
+            bool Result = _memberService.CreateMember(createMember);
+
+            if (Result)
+            {
+                TempData["SuccessMessage"] = "Member Created Successfuly";
+
+            }
+            else
+            {
+                TempData["ErrorMessage"] = "Member Failed To Create , Check Phone And Email";
+
+            }
+
+            return RedirectToAction(nameof(Index));
+        }
+        #endregion
+
+        #region Update Member
+      
+        public ActionResult MemberEdit(int id)
+        {
+            if (id <= 0)
+            {
+                TempData["ErrorMessage"] = "Id Of Member Can Not Be 0 Or Naigative Number";
+                return RedirectToAction(nameof(Index));
+
+            }
+            var Member = _memberService.GetMemberToUpdate(id);
+
+            if (Member is null)
+            {
+                TempData["ErrorMessage"] = "Member Not Found";
+                return RedirectToAction(nameof(Index));
+
+            }
+
+            return View(Member);
+        }
+        [HttpPost]
+        public ActionResult MemberEdit([FromRoute]int id ,MemberToUpdateViewModel viewModel)
+        {
+            if (!ModelState.IsValid)
+                return View(viewModel);
+
+            var Result = _memberService.UpdateMemberDetails(id, viewModel);
+
+            if (Result)
+            {
+                TempData["SuccessMessage"] = "Member Updated Successfuly";
+
+            }
+            else
+            {
+                TempData["ErrorMessage"] = "Member Failed To Update , Check Phone And Email";
+
+            }
+
+            return RedirectToAction(nameof(Index));
+
+
+        }
+
+        #endregion
+
+        #region Delete Member
+        public ActionResult Delete(int id)
+        {
+            if (id <= 0)
+            {
+                TempData["ErrorMessage"] = "Id Of Member Can Not Be 0 Or Naigative Number";
+                return RedirectToAction(nameof(Index));
+            }
+
+            var Member = _memberService.GetMemberDetails(id);
+            if(Member is null)
+            {
+                TempData["ErrorMessage"] = "Member Not Found";
+                return RedirectToAction(nameof(Index));
+            }
+            ViewBag.MemberId = id;
+
+            return View();
+                
+        }
+        [HttpPost]
+        public ActionResult DeleteConfirm(int id)
+        {
+
+            var Result = _memberService.RemoveMember(id);
+            if (Result)
+            {
+                TempData["SuccessMessage"] = "Member Delete Successfuly";
+
+            }
+            else
+            {
+                TempData["ErrorMessage"] = "Member Failed To Delete";
+
+            }
+
+            return RedirectToAction(nameof(Index));
+
+        }
+        #endregion
+    }
+}
