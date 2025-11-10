@@ -1,0 +1,15 @@
+D:\Course\Back-End\08-API\Assignments\E Commerce Wep Solution\E Commerce.ServicesAbstraction\bin\Debug\net8.0\E Commerce.ServicesAbstraction.deps.json
+D:\Course\Back-End\08-API\Assignments\E Commerce Wep Solution\E Commerce.ServicesAbstraction\bin\Debug\net8.0\E Commerce.ServicesAbstraction.dll
+D:\Course\Back-End\08-API\Assignments\E Commerce Wep Solution\E Commerce.ServicesAbstraction\bin\Debug\net8.0\E Commerce.ServicesAbstraction.pdb
+D:\Course\Back-End\08-API\Assignments\E Commerce Wep Solution\E Commerce.ServicesAbstraction\bin\Debug\net8.0\E Commerce.Shared.dll
+D:\Course\Back-End\08-API\Assignments\E Commerce Wep Solution\E Commerce.ServicesAbstraction\bin\Debug\net8.0\E Commerce.Shared.pdb
+D:\Course\Back-End\08-API\Assignments\E Commerce Wep Solution\E Commerce.ServicesAbstraction\obj\Debug\net8.0\E Commerce.ServicesAbstraction.csproj.AssemblyReference.cache
+D:\Course\Back-End\08-API\Assignments\E Commerce Wep Solution\E Commerce.ServicesAbstraction\obj\Debug\net8.0\E Commerce.ServicesAbstraction.GeneratedMSBuildEditorConfig.editorconfig
+D:\Course\Back-End\08-API\Assignments\E Commerce Wep Solution\E Commerce.ServicesAbstraction\obj\Debug\net8.0\E Commerce.ServicesAbstraction.AssemblyInfoInputs.cache
+D:\Course\Back-End\08-API\Assignments\E Commerce Wep Solution\E Commerce.ServicesAbstraction\obj\Debug\net8.0\E Commerce.ServicesAbstraction.AssemblyInfo.cs
+D:\Course\Back-End\08-API\Assignments\E Commerce Wep Solution\E Commerce.ServicesAbstraction\obj\Debug\net8.0\E Commerce.ServicesAbstraction.csproj.CoreCompileInputs.cache
+D:\Course\Back-End\08-API\Assignments\E Commerce Wep Solution\E Commerce.ServicesAbstraction\obj\Debug\net8.0\E Commer.DF26DDAD.Up2Date
+D:\Course\Back-End\08-API\Assignments\E Commerce Wep Solution\E Commerce.ServicesAbstraction\obj\Debug\net8.0\E Commerce.ServicesAbstraction.dll
+D:\Course\Back-End\08-API\Assignments\E Commerce Wep Solution\E Commerce.ServicesAbstraction\obj\Debug\net8.0\refint\E Commerce.ServicesAbstraction.dll
+D:\Course\Back-End\08-API\Assignments\E Commerce Wep Solution\E Commerce.ServicesAbstraction\obj\Debug\net8.0\E Commerce.ServicesAbstraction.pdb
+D:\Course\Back-End\08-API\Assignments\E Commerce Wep Solution\E Commerce.ServicesAbstraction\obj\Debug\net8.0\ref\E Commerce.ServicesAbstraction.dll
