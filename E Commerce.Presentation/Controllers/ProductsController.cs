@@ -1,5 +1,6 @@
 ﻿
 using E_Commerce.ServicesAbstraction;
+using E_Commerce.Shared;
 using E_Commerce.Shared.DTOs.ProductDTOs;
 using Microsoft.AspNetCore.Mvc;
 
@@ -17,9 +18,9 @@ namespace E_Commerce.Presentation.Controllers
         }
         //Get : BaseUrl/api/Products
         [HttpGet]
-        public async Task<ActionResult<IEnumerable<ProductDTO>>> GetProducts()
+        public async Task<ActionResult<PaginationResult<ProductDTO>>> GetProducts([FromQuery]ProductQueryParams queryParams)
         {
-            var Products = await _productService.GetAllProductsAsync();
+            var Products = await _productService.GetAllProductsAsync(queryParams);
             return Ok(Products);
         }
 

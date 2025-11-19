@@ -3,32 +3,28 @@
   "WorkspaceRootPath": "D:\\Course\\Back-End\\08-API\\Assignments\\E Commerce Wep Solution\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{365D14A5-C442-47F5-AECD-C51169D413F3}|E Commerce.Presentation\\E Commerce.Presentation.csproj|d:\\course\\back-end\\08-api\\assignments\\e commerce wep solution\\e commerce.presentation\\controllers\\basketcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{365D14A5-C442-47F5-AECD-C51169D413F3}|E Commerce.Presentation\\E Commerce.Presentation.csproj|solutionrelative:e commerce.presentation\\controllers\\basketcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{8770F93B-1102-4E29-964C-978A182E81D1}|E Commerce Wep\\E Commerce Wep.csproj|d:\\course\\back-end\\08-api\\assignments\\e commerce wep solution\\e commerce wep\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{8770F93B-1102-4E29-964C-978A182E81D1}|E Commerce Wep\\E Commerce Wep.csproj|solutionrelative:e commerce wep\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5AA4F66B-912C-4AFF-A14F-9061F50946C8}|E Commerce.Services\\E Commerce.Services.csproj|d:\\course\\back-end\\08-api\\assignments\\e commerce wep solution\\e commerce.services\\serviceassemplyreference.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5AA4F66B-912C-4AFF-A14F-9061F50946C8}|E Commerce.Services\\E Commerce.Services.csproj|solutionrelative:e commerce.services\\serviceassemplyreference.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{C3094A76-BDD3-45F5-87EA-CCE53487B4F7}|E Commerce.Shared\\E Commerce.Shared.csproj|d:\\course\\back-end\\08-api\\assignments\\e commerce wep solution\\e commerce.shared\\dtos\\basketdtos\\basketitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3094A76-BDD3-45F5-87EA-CCE53487B4F7}|E Commerce.Shared\\E Commerce.Shared.csproj|solutionrelative:e commerce.shared\\dtos\\basketdtos\\basketitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5AA4F66B-912C-4AFF-A14F-9061F50946C8}|E Commerce.Services\\E Commerce.Services.csproj|d:\\course\\back-end\\08-api\\assignments\\e commerce wep solution\\e commerce.services\\mappingprofiles\\productprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5AA4F66B-912C-4AFF-A14F-9061F50946C8}|E Commerce.Services\\E Commerce.Services.csproj|solutionrelative:e commerce.services\\mappingprofiles\\productprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{C3094A76-BDD3-45F5-87EA-CCE53487B4F7}|E Commerce.Shared\\E Commerce.Shared.csproj|d:\\course\\back-end\\08-api\\assignments\\e commerce wep solution\\e commerce.shared\\dtos\\basketdtos\\basketdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C3094A76-BDD3-45F5-87EA-CCE53487B4F7}|E Commerce.Shared\\E Commerce.Shared.csproj|solutionrelative:e commerce.shared\\dtos\\basketdtos\\basketdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{5AA4F66B-912C-4AFF-A14F-9061F50946C8}|E Commerce.Services\\E Commerce.Services.csproj|d:\\course\\back-end\\08-api\\assignments\\e commerce wep solution\\e commerce.services\\mappingprofiles\\productpictureurlresolver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5AA4F66B-912C-4AFF-A14F-9061F50946C8}|E Commerce.Services\\E Commerce.Services.csproj|solutionrelative:e commerce.services\\mappingprofiles\\productpictureurlresolver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{7D734575-FE56-4574-80E6-053C790C072B}|E Commerce.Domain\\E Commerce.Domain.csproj|d:\\course\\back-end\\08-api\\assignments\\e commerce wep solution\\e commerce.domain\\entites\\basketmodule\\basketitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D734575-FE56-4574-80E6-053C790C072B}|E Commerce.Domain\\E Commerce.Domain.csproj|solutionrelative:e commerce.domain\\entites\\basketmodule\\basketitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8770F93B-1102-4E29-964C-978A182E81D1}|E Commerce Wep\\E Commerce Wep.csproj|d:\\course\\back-end\\08-api\\assignments\\e commerce wep solution\\e commerce wep\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{8770F93B-1102-4E29-964C-978A182E81D1}|E Commerce Wep\\E Commerce Wep.csproj|solutionrelative:e commerce wep\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{5AA4F66B-912C-4AFF-A14F-9061F50946C8}|E Commerce.Services\\E Commerce.Services.csproj|d:\\course\\back-end\\08-api\\assignments\\e commerce wep solution\\e commerce.services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{5AA4F66B-912C-4AFF-A14F-9061F50946C8}|E Commerce.Services\\E Commerce.Services.csproj|solutionrelative:e commerce.services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{365D14A5-C442-47F5-AECD-C51169D413F3}|E Commerce.Presentation\\E Commerce.Presentation.csproj|d:\\course\\back-end\\08-api\\assignments\\e commerce wep solution\\e commerce.presentation\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{365D14A5-C442-47F5-AECD-C51169D413F3}|E Commerce.Presentation\\E Commerce.Presentation.csproj|solutionrelative:e commerce.presentation\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{7D734575-FE56-4574-80E6-053C790C072B}|E Commerce.Domain\\E Commerce.Domain.csproj|d:\\course\\back-end\\08-api\\assignments\\e commerce wep solution\\e commerce.domain\\contracts\\ibasketrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D734575-FE56-4574-80E6-053C790C072B}|E Commerce.Domain\\E Commerce.Domain.csproj|solutionrelative:e commerce.domain\\contracts\\ibasketrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -38,97 +34,88 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 3,
           "Children": [
             {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0174dea2-fdbe-4ef1-8f99-c0beae78880f}"
+            },
+            {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "ServiceAssemplyReference.cs",
-              "DocumentMoniker": "D:\\Course\\Back-End\\08-API\\Assignments\\E Commerce Wep Solution\\E Commerce.Services\\ServiceAssemplyReference.cs",
-              "RelativeDocumentMoniker": "E Commerce.Services\\ServiceAssemplyReference.cs",
-              "ToolTip": "D:\\Course\\Back-End\\08-API\\Assignments\\E Commerce Wep Solution\\E Commerce.Services\\ServiceAssemplyReference.cs",
-              "RelativeToolTip": "E Commerce.Services\\ServiceAssemplyReference.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 2,
+              "Title": "BasketItemDTO.cs",
+              "DocumentMoniker": "D:\\Course\\Back-End\\08-API\\Assignments\\E Commerce Wep Solution\\E Commerce.Shared\\DTOs\\BasketDTOs\\BasketItemDTO.cs",
+              "RelativeDocumentMoniker": "E Commerce.Shared\\DTOs\\BasketDTOs\\BasketItemDTO.cs",
+              "ToolTip": "D:\\Course\\Back-End\\08-API\\Assignments\\E Commerce Wep Solution\\E Commerce.Shared\\DTOs\\BasketDTOs\\BasketItemDTO.cs",
+              "RelativeToolTip": "E Commerce.Shared\\DTOs\\BasketDTOs\\BasketItemDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAKAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-09T23:50:49.615Z",
+              "WhenOpened": "2025-11-19T00:02:01.419Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "Program.cs",
               "DocumentMoniker": "D:\\Course\\Back-End\\08-API\\Assignments\\E Commerce Wep Solution\\E Commerce Wep\\Program.cs",
               "RelativeDocumentMoniker": "E Commerce Wep\\Program.cs",
               "ToolTip": "D:\\Course\\Back-End\\08-API\\Assignments\\E Commerce Wep Solution\\E Commerce Wep\\Program.cs",
               "RelativeToolTip": "E Commerce Wep\\Program.cs",
-              "ViewState": "AgIAAC0AAAAAAAAAAAAAAD0AAAAhAAAAAAAAAA==",
+              "ViewState": "AgIAABcAAAAAAAAAAAAAACkAAAAQAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-09T23:10:55.084Z",
+              "WhenOpened": "2025-11-18T23:37:21.976Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BasketController.cs",
+              "DocumentMoniker": "D:\\Course\\Back-End\\08-API\\Assignments\\E Commerce Wep Solution\\E Commerce.Presentation\\Controllers\\BasketController.cs",
+              "RelativeDocumentMoniker": "E Commerce.Presentation\\Controllers\\BasketController.cs",
+              "ToolTip": "D:\\Course\\Back-End\\08-API\\Assignments\\E Commerce Wep Solution\\E Commerce.Presentation\\Controllers\\BasketController.cs",
+              "RelativeToolTip": "E Commerce.Presentation\\Controllers\\BasketController.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAACQAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T23:34:33.076Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 3,
-              "Title": "ProductPictureUrlResolver.cs",
-              "DocumentMoniker": "D:\\Course\\Back-End\\08-API\\Assignments\\E Commerce Wep Solution\\E Commerce.Services\\MappingProfiles\\ProductPictureUrlResolver.cs",
-              "RelativeDocumentMoniker": "E Commerce.Services\\MappingProfiles\\ProductPictureUrlResolver.cs",
-              "ToolTip": "D:\\Course\\Back-End\\08-API\\Assignments\\E Commerce Wep Solution\\E Commerce.Services\\MappingProfiles\\ProductPictureUrlResolver.cs",
-              "RelativeToolTip": "E Commerce.Services\\MappingProfiles\\ProductPictureUrlResolver.cs",
-              "ViewState": "AgIAABIAAAAAAAAAAAAAACcAAAAFAAAAAAAAAA==",
+              "Title": "BasketDTO.cs",
+              "DocumentMoniker": "D:\\Course\\Back-End\\08-API\\Assignments\\E Commerce Wep Solution\\E Commerce.Shared\\DTOs\\BasketDTOs\\BasketDTO.cs",
+              "RelativeDocumentMoniker": "E Commerce.Shared\\DTOs\\BasketDTOs\\BasketDTO.cs",
+              "ToolTip": "D:\\Course\\Back-End\\08-API\\Assignments\\E Commerce Wep Solution\\E Commerce.Shared\\DTOs\\BasketDTOs\\BasketDTO.cs",
+              "RelativeToolTip": "E Commerce.Shared\\DTOs\\BasketDTOs\\BasketDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-07T23:10:17.781Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "ProductProfile.cs",
-              "DocumentMoniker": "D:\\Course\\Back-End\\08-API\\Assignments\\E Commerce Wep Solution\\E Commerce.Services\\MappingProfiles\\ProductProfile.cs",
-              "RelativeDocumentMoniker": "E Commerce.Services\\MappingProfiles\\ProductProfile.cs",
-              "ToolTip": "D:\\Course\\Back-End\\08-API\\Assignments\\E Commerce Wep Solution\\E Commerce.Services\\MappingProfiles\\ProductProfile.cs",
-              "RelativeToolTip": "E Commerce.Services\\MappingProfiles\\ProductProfile.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAABlAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-07T23:01:03.8Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "appsettings.Development.json",
-              "DocumentMoniker": "D:\\Course\\Back-End\\08-API\\Assignments\\E Commerce Wep Solution\\E Commerce Wep\\appsettings.Development.json",
-              "RelativeDocumentMoniker": "E Commerce Wep\\appsettings.Development.json",
-              "ToolTip": "D:\\Course\\Back-End\\08-API\\Assignments\\E Commerce Wep Solution\\E Commerce Wep\\appsettings.Development.json",
-              "RelativeToolTip": "E Commerce Wep\\appsettings.Development.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAMAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-11-07T23:15:18.074Z",
+              "WhenOpened": "2025-11-18T23:16:31.294Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 5,
-              "Title": "ProductService.cs",
-              "DocumentMoniker": "D:\\Course\\Back-End\\08-API\\Assignments\\E Commerce Wep Solution\\E Commerce.Services\\ProductService.cs",
-              "RelativeDocumentMoniker": "E Commerce.Services\\ProductService.cs",
-              "ToolTip": "D:\\Course\\Back-End\\08-API\\Assignments\\E Commerce Wep Solution\\E Commerce.Services\\ProductService.cs",
-              "RelativeToolTip": "E Commerce.Services\\ProductService.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Title": "IBasketRepository.cs",
+              "DocumentMoniker": "D:\\Course\\Back-End\\08-API\\Assignments\\E Commerce Wep Solution\\E Commerce.Domain\\Contracts\\IBasketRepository.cs",
+              "RelativeDocumentMoniker": "E Commerce.Domain\\Contracts\\IBasketRepository.cs",
+              "ToolTip": "D:\\Course\\Back-End\\08-API\\Assignments\\E Commerce Wep Solution\\E Commerce.Domain\\Contracts\\IBasketRepository.cs",
+              "RelativeToolTip": "E Commerce.Domain\\Contracts\\IBasketRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAKAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-07T23:01:01.455Z",
+              "WhenOpened": "2025-11-18T22:55:35.796Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "ProductsController.cs",
-              "DocumentMoniker": "D:\\Course\\Back-End\\08-API\\Assignments\\E Commerce Wep Solution\\E Commerce.Presentation\\Controllers\\ProductsController.cs",
-              "RelativeDocumentMoniker": "E Commerce.Presentation\\Controllers\\ProductsController.cs",
-              "ToolTip": "D:\\Course\\Back-End\\08-API\\Assignments\\E Commerce Wep Solution\\E Commerce.Presentation\\Controllers\\ProductsController.cs",
-              "RelativeToolTip": "E Commerce.Presentation\\Controllers\\ProductsController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAAqAAAAAAAAAA==",
+              "DocumentIndex": 4,
+              "Title": "BasketItem.cs",
+              "DocumentMoniker": "D:\\Course\\Back-End\\08-API\\Assignments\\E Commerce Wep Solution\\E Commerce.Domain\\Entites\\BasketModule\\BasketItem.cs",
+              "RelativeDocumentMoniker": "E Commerce.Domain\\Entites\\BasketModule\\BasketItem.cs",
+              "ToolTip": "D:\\Course\\Back-End\\08-API\\Assignments\\E Commerce Wep Solution\\E Commerce.Domain\\Entites\\BasketModule\\BasketItem.cs",
+              "RelativeToolTip": "E Commerce.Domain\\Entites\\BasketModule\\BasketItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAbAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-07T21:41:20.037Z",
+              "WhenOpened": "2025-11-18T22:52:22.272Z",
               "EditorCaption": ""
             }
           ]

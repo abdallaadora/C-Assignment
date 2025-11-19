@@ -19,3 +19,4 @@ D:\Course\Back-End\08-API\Assignments\E Commerce Wep Solution\E Commerce.Persist
 D:\Course\Back-End\08-API\Assignments\E Commerce Wep Solution\E Commerce.Persistence\obj\Debug\net8.0\refint\E Commerce.Persistence.dll
 D:\Course\Back-End\08-API\Assignments\E Commerce Wep Solution\E Commerce.Persistence\obj\Debug\net8.0\E Commerce.Persistence.pdb
 D:\Course\Back-End\08-API\Assignments\E Commerce Wep Solution\E Commerce.Persistence\obj\Debug\net8.0\ref\E Commerce.Persistence.dll
+D:\Course\Back-End\08-API\Assignments\E Commerce Wep Solution\E Commerce.Persistence\obj\Debug\net8.0\E Commerce.Persistence.sourcelink.json

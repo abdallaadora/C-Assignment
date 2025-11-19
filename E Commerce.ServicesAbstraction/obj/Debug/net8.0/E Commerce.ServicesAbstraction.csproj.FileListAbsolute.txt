@@ -13,3 +13,4 @@ D:\Course\Back-End\08-API\Assignments\E Commerce Wep Solution\E Commerce.Service
 D:\Course\Back-End\08-API\Assignments\E Commerce Wep Solution\E Commerce.ServicesAbstraction\obj\Debug\net8.0\refint\E Commerce.ServicesAbstraction.dll
 D:\Course\Back-End\08-API\Assignments\E Commerce Wep Solution\E Commerce.ServicesAbstraction\obj\Debug\net8.0\E Commerce.ServicesAbstraction.pdb
 D:\Course\Back-End\08-API\Assignments\E Commerce Wep Solution\E Commerce.ServicesAbstraction\obj\Debug\net8.0\ref\E Commerce.ServicesAbstraction.dll
+D:\Course\Back-End\08-API\Assignments\E Commerce Wep Solution\E Commerce.ServicesAbstraction\obj\Debug\net8.0\E Commerce.ServicesAbstraction.sourcelink.json

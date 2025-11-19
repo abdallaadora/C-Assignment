@@ -17,3 +17,4 @@ D:\Course\Back-End\08-API\Assignments\E Commerce Wep Solution\E Commerce.Service
 D:\Course\Back-End\08-API\Assignments\E Commerce Wep Solution\E Commerce.Services\obj\Debug\net8.0\refint\E Commerce.Services.dll
 D:\Course\Back-End\08-API\Assignments\E Commerce Wep Solution\E Commerce.Services\obj\Debug\net8.0\E Commerce.Services.pdb
 D:\Course\Back-End\08-API\Assignments\E Commerce Wep Solution\E Commerce.Services\obj\Debug\net8.0\ref\E Commerce.Services.dll
+D:\Course\Back-End\08-API\Assignments\E Commerce Wep Solution\E Commerce.Services\obj\Debug\net8.0\E Commerce.Services.sourcelink.json

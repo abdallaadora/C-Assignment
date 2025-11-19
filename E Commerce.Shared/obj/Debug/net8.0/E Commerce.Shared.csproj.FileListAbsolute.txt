@@ -9,3 +9,4 @@ D:\Course\Back-End\08-API\Assignments\E Commerce Wep Solution\E Commerce.Shared\
 D:\Course\Back-End\08-API\Assignments\E Commerce Wep Solution\E Commerce.Shared\obj\Debug\net8.0\refint\E Commerce.Shared.dll
 D:\Course\Back-End\08-API\Assignments\E Commerce Wep Solution\E Commerce.Shared\obj\Debug\net8.0\E Commerce.Shared.pdb
 D:\Course\Back-End\08-API\Assignments\E Commerce Wep Solution\E Commerce.Shared\obj\Debug\net8.0\ref\E Commerce.Shared.dll
+D:\Course\Back-End\08-API\Assignments\E Commerce Wep Solution\E Commerce.Shared\obj\Debug\net8.0\E Commerce.Shared.sourcelink.json
