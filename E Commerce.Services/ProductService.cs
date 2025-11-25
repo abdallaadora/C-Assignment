@@ -1,6 +1,7 @@
 ﻿using AutoMapper;
 using E_Commerce.Domain.Contracts;
 using E_Commerce.Domain.Entites.ProductModule;
+using E_Commerce.Services.Exceptions;
 using E_Commerce.Services.Specifications;
 using E_Commerce.ServicesAbstraction;
 using E_Commerce.Shared;
@@ -51,6 +52,8 @@ namespace E_Commerce.Services
         {
             var Spec = new ProductWithProductTypeAndBrandSpecification(id);
             var Product = await _unitOfWork.GetRepository<Product, int>().GetByIdAsync(Spec);
+            if (Product is null)
+                throw new ProductNotFoundException(id);
             return _mapper.Map<ProductDTO>(Product);
         }
     }

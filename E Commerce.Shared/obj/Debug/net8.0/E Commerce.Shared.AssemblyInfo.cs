@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("E Commerce.Shared")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+934e9878bd43f3a6f23ea5f23c623bdb4b142960")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+499d35263ada7ac36f4357c7f88b00e6317ece79")]
 [assembly: System.Reflection.AssemblyProductAttribute("E Commerce.Shared")]
 [assembly: System.Reflection.AssemblyTitleAttribute("E Commerce.Shared")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

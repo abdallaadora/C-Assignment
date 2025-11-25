@@ -1,4 +1,5 @@
 ﻿
+using E_Commerce.Presentation.Attributes;
 using E_Commerce.ServicesAbstraction;
 using E_Commerce.Shared;
 using E_Commerce.Shared.DTOs.ProductDTOs;
@@ -18,6 +19,7 @@ namespace E_Commerce.Presentation.Controllers
         }
         //Get : BaseUrl/api/Products
         [HttpGet]
+        [RedisCache]
         public async Task<ActionResult<PaginationResult<ProductDTO>>> GetProducts([FromQuery]ProductQueryParams queryParams)
         {
             var Products = await _productService.GetAllProductsAsync(queryParams);
@@ -32,6 +34,7 @@ namespace E_Commerce.Presentation.Controllers
             return Ok(Product);
         }
         [HttpGet("brands")]
+        [RedisCache]
         //Get : BaseUrl/api/Products/Brands
 
         public async Task<ActionResult<IEnumerable<BrandDTO>>> GetAllBrands()
@@ -40,6 +43,7 @@ namespace E_Commerce.Presentation.Controllers
             return Ok(Brands);
         }
         [HttpGet("types")]
+        [RedisCache]
         //Get : BaseUrl/api/Products/types
         public async Task<ActionResult<IEnumerable<TypeDTO>>> GetAllTypes()
         {
